@@ -1,0 +1,16 @@
+{
+  "name": "medicine-verification-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medicine Barcode Generation & Scanning System",
+  "scripts": {
+    "dev": "npm --prefix frontend/web run dev",
+    "backend": "npm --prefix backend run dev",
+    "web": "npm --prefix frontend/web run dev",
+    "mobile": "npm --prefix frontend/mobile run start",
+    "blockchain:node": "npm --prefix blockchain run node",
+    "blockchain:compile": "npm --prefix blockchain run compile",
+    "blockchain:deploy": "npm --prefix blockchain run deploy",
+    "blockchain:sync": "npm --prefix backend run sync:blockchain"
+  }
+}
